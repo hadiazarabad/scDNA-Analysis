@@ -1,0 +1,47 @@
+============================================================
+CNV Detection Statistics
+============================================================
+
+CNVs per Cell:
+  AAACCTGCACCTTGTC: 4 total (0 amplifications, 4 deletions)
+  AAACGGGAGTCCTCCT: 0 total (0 amplifications, 0 deletions)
+  AAACGGGTCCAGAGGA: 6 total (0 amplifications, 6 deletions)
+  AAAGATGCAGTTTACG: 0 total (0 amplifications, 0 deletions)
+  AAAGCAACAGGAATGC: 4 total (0 amplifications, 4 deletions)
+  AAAGCAATCGGAATCT: 24 total (20 amplifications, 4 deletions)
+  AAAGTAGAGTGTACTC: 0 total (0 amplifications, 0 deletions)
+  AAAGTAGCAGCCTATA: 19 total (19 amplifications, 0 deletions)
+  AAAGTAGGTACAGTTC: 0 total (0 amplifications, 0 deletions)
+  AAAGTAGTCGCATGAT: 10 total (4 amplifications, 6 deletions)
+  AAAGTAGTCTATCCCG: 0 total (0 amplifications, 0 deletions)
+  AAATGCCAGTACGTTC: 4 total (0 amplifications, 4 deletions)
+  AAATGCCCATTGGTAC: 0 total (0 amplifications, 0 deletions)
+  AAATGCCGTTGGTTTG: 0 total (0 amplifications, 0 deletions)
+  AACACGTTCTTAGAGC: 0 total (0 amplifications, 0 deletions)
+  AACCATGAGATGTCGG: 0 total (0 amplifications, 0 deletions)
+  AACCATGGTGTGGTTT: 6 total (0 amplifications, 6 deletions)
+  AACCATGTCACCACCT: 0 total (0 amplifications, 0 deletions)
+  AACCATGTCACCAGGC: 40 total (40 amplifications, 0 deletions)
+  AACCATGTCGTATCAG: 0 total (0 amplifications, 0 deletions)
+  AACCATGTCGTTTATC: 0 total (0 amplifications, 0 deletions)
+  AACCGCGCACCTATCC: 0 total (0 amplifications, 0 deletions)
+  AACCGCGGTGTCAATC: 17 total (17 amplifications, 0 deletions)
+  AACCGCGTCAAAGACA: 0 total (0 amplifications, 0 deletions)
+  AACGTTGTCGACCAGC: 30 total (30 amplifications, 0 deletions)
+  AACTCAGAGCTAGGCA: 0 total (0 amplifications, 0 deletions)
+  AACTCAGCAAGAAAGG: 0 total (0 amplifications, 0 deletions)
+  AACTCAGTCAGGATCT: 5 total (0 amplifications, 5 deletions)
+  AACTCAGTCCCAAGAT: 51 total (51 amplifications, 0 deletions)
+  AACTCCCCAAGCCCAC: 0 total (0 amplifications, 0 deletions)
+
+Overall Statistics:
+  Total CNV segments: 220
+  Amplifications: 181
+  Deletions: 39
+
+CNV Size Distribution:
+  Mean size: 1003062 bp
+  Median size: 445804 bp
+  Min size: 425247 bp
+  Max size: 4861112 bp
+============================================================
