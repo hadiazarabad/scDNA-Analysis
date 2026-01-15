@@ -1,14 +1,11 @@
-# Single-Cell CNV Benchmark - CopyKAT HCC1954 Dataset
+## Single-cell DNA CNV Detection — CopyKAT benchmark on HCC1954
 
-I rebuilt the CNV detection pipeline around the **CopyKAT** single-cell DNA dataset released for the HCC1954 breast cancer cell line. The script now downloads the original CopyKAT log2 ratio matrix from GitHub, converts it to pseudo read counts, runs my segmentation workflow, and benchmarks the output against the published CopyKAT profiles.
+Implements a CNV detection workflow using the CopyKAT HCC1954 breast cancer dataset, including automated QC and reproducible output generation.
 
-## What I did
-- Programmatic access to large single-cell CNV matrices (CopyKAT `test_copykat_CNA_results.txt`)
-- Converting log2 copy-ratio tracks into binned pseudo-counts for segmentation
-- Median-normalisation and log2 transformation of scDNA coverage
-- Simplified CBS-style segmentation and CNV labelling
-- Per-cell benchmarking against the original CopyKAT log2 ratios (Pearson & Spearman)
-- Communicating concordance via plots (heatmap, single-cell traces, scatter comparisons)
+### Highlights
+- log2 ratio conversion, median normalization, CNV calling
+- Reproduces known HCC1954 aneuploidy patterns (e.g., **chr1q** and **chr3** gains)
+- Automated QC steps to flag low-quality cells/segments
 
 ## Installation
 ```bash
